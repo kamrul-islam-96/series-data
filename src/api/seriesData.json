@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Adolescence",
+    "release_date": "2025-03-13",
+    "country": "United Kingdom",
+    "genre": ["Crime", "Psychological Drama"],
+    "description": "A gripping four-part British drama that follows a family shattered by their 13-year-old son's shocking arrest for murder. Notably, all episodes were shot in one continuous take.",
+    "id": "one"
+  },
+  {
+    "title": "American Primeval",
+    "release_date": "2025-01-09",
+    "country": "United States",
+    "genre": ["Western", "Drama"],
+    "description": "A gritty six-part Western set during the 1857 Utah War, following a mother and son's perilous journey to reunite with their family amidst the chaos of war.",
+    "id": "two"
+  },
+  {
+    "title": "Asura",
+    "release_date": "2025-01-09",
+    "country": "Japan",
+    "genre": ["Drama"],
+    "description": "A Japanese drama series directed by Hirokazu Kore-eda, adapting the 1979 series 'Ashura no Gotoku', focusing on the complex lives of the Takezawa sisters.",
+    "id": "three"
+  },
+  {
+    "title": "Squid Game: Season 2",
+    "release_date": "2024-12-26",
+    "country": "South Korea",
+    "genre": ["Thriller", "Drama"],
+    "description": "The second season of the dystopian survival thriller continues the story of Seong Gi-hun as he re-enters the deadly games to uncover their secrets.",
+    "id": "four"
+  },
+  {
+    "title": "Al norte del norte",
+    "release_date": "2025-04-10",
+    "country": "Canada",
+    "genre": ["Drama"],
+    "description": "A Canadian series following Siaja, a young Inuit woman who leaves her routine life in Ice Cave to forge her own path, highlighting indigenous culture.",
+    "id": "five"
+  },
+  {
+    "title": "Echoes of Silence",
+    "release_date": "2025-05-02",
+    "country": "Germany",
+    "genre": ["Mystery", "Thriller"],
+    "description": "A German thriller where a deaf woman uncovers a government conspiracy while searching for her missing brother.",
+    "id": "six"
+  },
+  {
+    "title": "Under the Sakura Tree",
+    "release_date": "2025-02-14",
+    "country": "Japan",
+    "genre": ["Romance", "Drama"],
+    "description": "A poetic story of two lovers separated by fate, set against the blooming cherry blossoms of Kyoto.",
+    "id": "seven"
+  },
+  {
+    "title": "The Frozen Pact",
+    "release_date": "2025-06-01",
+    "country": "Norway",
+    "genre": ["Crime", "Drama"],
+    "description": "A group of childhood friends in Oslo must confront a secret pact after one of them is murdered.",
+    "id": "eight"
+  },
+  {
+    "title": "Echo Valley",
+    "release_date": "2025-07-20",
+    "country": "Australia",
+    "genre": ["Mystery", "Drama"],
+    "description": "When a reclusive writer disappears, a young journalist digs into the mysteries hidden in Echo Valley.",
+    "id": "nine"
+  },
+  {
+    "title": "Burning Sunlight",
+    "release_date": "2024-11-15",
+    "country": "Mexico",
+    "genre": ["Drama", "Political"],
+    "description": "Set in rural Mexico, a schoolteacher fights corruption and organized crime threatening her village.",
+    "id": "ten"
+  },
+  {
+    "title": "Zero Tolerance",
+    "release_date": "2025-08-01",
+    "country": "United States",
+    "genre": ["Action", "Thriller"],
+    "description": "An ex-agent must go rogue when his former employers frame him for an international crime.",
+    "id": "eleven"
+  },
+  {
+    "title": "Deserted Hearts",
+    "release_date": "2025-03-30",
+    "country": "United Arab Emirates",
+    "genre": ["Drama", "Romance"],
+    "description": "Two strangers lost in the Arabian desert forge an unexpected bond amidst survival.",
+    "id": "twelve"
+  },
+  {
+    "title": "The Last Monsoon",
+    "release_date": "2025-06-18",
+    "country": "India",
+    "genre": ["Drama"],
+    "description": "In a small Indian village, a farmer battles nature and politics during the final monsoon of his life.",
+    "id": "thirteen"
+  },
+  {
+    "title": "Neon Dust",
+    "release_date": "2025-09-12",
+    "country": "South Korea",
+    "genre": ["Sci-Fi", "Drama"],
+    "description": "In a futuristic Seoul, a hacker discovers a secret AI project that could end humanity.",
+    "id": "fourteen"
+  },
+  {
+    "title": "The Orphan's Letter",
+    "release_date": "2025-05-25",
+    "country": "France",
+    "genre": ["Historical", "Drama"],
+    "description": "Based on true events, this series follows an orphan's journey through WWII-era France after a mysterious letter changes everything.",
+    "id": "fifteen"
+  },
+  {
+    "title": "Digital Eden",
+    "release_date": "2025-10-01",
+    "country": "Singapore",
+    "genre": ["Sci-Fi", "Thriller"],
+    "description": "In a world where memories can be bought and sold, one woman seeks her original identity.",
+    "id": "sixteen"
+  },
+  {
+    "title": "The Crimson Wave",
+    "release_date": "2025-04-05",
+    "country": "Spain",
+    "genre": ["Mystery", "Drama"],
+    "description": "A retired detective in Madrid is pulled back into the field after a copycat killer emerges.",
+    "id": "seventeen"
+  },
+  {
+    "title": "Borderless",
+    "release_date": "2025-07-01",
+    "country": "Italy",
+    "genre": ["Drama", "Political"],
+    "description": "A gripping tale of migrants, journalists, and activists fighting for justice across the Mediterranean.",
+    "id": "eighteen"
+  },
+  {
+    "title": "The Hive",
+    "release_date": "2025-08-15",
+    "country": "China",
+    "genre": ["Sci-Fi", "Thriller"],
+    "description": "In a surveillance state, a rogue scientist builds a hidden network to fight digital oppression.",
+    "id": "nineteen"
+  },
+  {
+    "title": "Beneath the Ashes",
+    "release_date": "2025-02-22",
+    "country": "Iceland",
+    "genre": ["Drama", "Mystery"],
+    "description": "After a volcanic eruption, a buried village reveals secrets that were meant to stay hidden forever.",
+    "id": "twenty"
+  }
+]
